@@ -1,4 +1,4 @@
-# ******# FindEats******
+# ****** FindEats******
 Descrição
 Descrição tecnica
 
