@@ -1,8 +1,8 @@
 # **A ideia**
 Descrição
-Descrição tecnica
+Descrição técnica
 
-# **Importancia**
+# **Importância**
 descrições
 
 # **Equipe**
