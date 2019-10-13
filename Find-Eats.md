@@ -1,12 +1,12 @@
-# ****** FindEats******
+# **A ideia**
 Descrição
 Descrição tecnica
 
-# <importancia>
+# **Importancia**
 descrições
 
-# <equipe>
+# **Equipe**
 descrições
 
-# <orientadore>
+# **Orientadores**
 descrições
