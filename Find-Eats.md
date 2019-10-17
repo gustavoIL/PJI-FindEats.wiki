@@ -13,4 +13,6 @@ O FindEats tem como objetivo assumir um papel fundamental no dia a dia dos usuá
 Nossa equipe é formada por três integrantes atualmente matriculados no último ano do curso técnico em informática integrado ao ensino médio no instituto federal de Bragança Paulista, estes são Carlos Alberto de Oliveira Filho, Davi Martini Agrello Cintra e Gustavo Ita Lopes de Lira.
 
 # **Orientadores**
-descrições
+Ana Paula Müller Giancoli 
+Doutorado em Engenharia Biomédica pela Universidade de Mogi das Cruzes, Brasil(2015)
+Prof. do Ensino Básico, Técnico e Tecnológico do Instituto Federal de São Paulo , Brasil
