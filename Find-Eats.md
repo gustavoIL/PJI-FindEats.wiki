@@ -10,7 +10,7 @@ A pesquisa científica, o estudo de caso, e a revisão de literatura, constituem
 O FindEats tem como objetivo assumir um papel fundamental no dia a dia dos usuários, com o seu sistema de seleção de receitas personalizado a aplicação será capaz de selecionar as receitas mais saldáveis possíveis com base nas necessidades destes usuários. Ademais, com a funcionalidade de rede social, o projeto será de suma importância no compartilhamento de conhecimentos ente os clientes, desta forma contribuindo para uma maior exploração da área da gastronomia que atualmente é tão pouco conhecida em âmbito nacional.
 
 # **Equipe**
-descrições
+Nossa equipe é formada por três integrantes atualmente matriculados no último ano do curso técnico em informática integrado ao ensino médio no instituto federal de Bragança Paulista, estes são Carlos Alberto de Oliveira Filho, Davi Martini Agrello Cintra e Gustavo Ita Lopes de Lira.
 
 # **Orientadores**
 descrições
