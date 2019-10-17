@@ -14,5 +14,5 @@ Nossa equipe é formada por três integrantes atualmente matriculados no último
 
 # **Orientadores**
 Ana Paula Müller Giancoli -
-### Doutorado em Engenharia Biomédica pela Universidade de Mogi das Cruzes, Brasil(2015)
-### Prof. do Ensino Básico, Técnico e Tecnológico do Instituto Federal de São Paulo , Brasil
+*  Doutorado em Engenharia Biomédica pela Universidade de Mogi das Cruzes, Brasil(2015)
+*  Prof. do Ensino Básico, Técnico e Tecnológico do Instituto Federal de São Paulo , Brasil
