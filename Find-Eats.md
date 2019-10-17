@@ -13,6 +13,6 @@ O FindEats tem como objetivo assumir um papel fundamental no dia a dia dos usuá
 Nossa equipe é formada por três integrantes atualmente matriculados no último ano do curso técnico em informática integrado ao ensino médio no instituto federal de Bragança Paulista, estes são Carlos Alberto de Oliveira Filho, Davi Martini Agrello Cintra e Gustavo Ita Lopes de Lira.
 
 # **Orientadores**
-Ana Paula Müller Giancoli
+Ana Paula Müller Giancoli - [Lattes](http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K4380171H5&tokenCaptchar=03AOLTBLR4pvRWs0EhDg3D4gNvr1iMc_CULyKBtY6KNvP4grOZUXCb8PcpUzWbOmIznY0SRUblum7weDiJlRF6ox6K3RvopzigW5V2PbBm_WRhqgBOF2YYhIYkw5cgt013TL52Ivad4G-OBZ9aiZBiqR9M0PW4CNcOBX8ZBHTr3fD-xua-sHLQbF12p1DZ8muvKhMjRorqmHbykxxcKpwj9A3BIRbSOVY0lU2GlK9aRh9oPR2e-J8XrHAXK-fyUfRyCz7N0lYCnDFBK_P-yCZrsfb6v_Rmd1iyMcAnxY4cn6QyGx0Rl7fSLzZnULC-XCwK-nLI4GCZZNbb2Lr14Y8PWq0kL9RJ0NwYjyxV4tzc9u51_Hw764P0YsDyAOLFNtT-vZPL7-zpneVHFOCQdzJ6VBWij6FLhhW9jw1RDvWs_bP5K7v2NBR_tFJI5LzMujJyYSsRK3BdLFGLZqMokcSW43YowlL8wlvwDg3NjcJInO8eQuw4ObRXaKBRLn0Bhuj8I-GlVIKN8SI6RA9EUwQne5smvW_2Vy5aaPbRJtS550FOUtD4imNWQFkmTuANiXh1no5waTTLCJ1D)
 *  Doutorado em Engenharia Biomédica pela Universidade de Mogi das Cruzes, Brasil (2015)
 *  Prof. do Ensino Básico, Técnico e Tecnológico do Instituto Federal de São Paulo, Brasil
